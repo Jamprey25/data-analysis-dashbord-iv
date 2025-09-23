@@ -130,8 +130,10 @@ const Index = () => {
             }} />
           </>
         )}
+      <footer className="text-center p-4 text-sm text-slate-500">IV amprey 2025 </footer>
       </div>
     </div>
+    
   );
 };
 
